@@ -32,5 +32,5 @@ de todo, y sobre la que el Css cumple su papel.
 2) Activas el plugin y comienza a escuchar lo que dices.
 3) Cierra la escucha y setea en **Description** lo que has hablado.
 1) Cambia el idioma.
-1) Echa foto y la muestra
+1) Realiza foto y la muestra
 1) Te sales de la aplicación y te deslogueas.
