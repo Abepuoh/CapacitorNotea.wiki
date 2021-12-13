@@ -27,7 +27,7 @@ public class MainActivity extends BridgeActivity {
   }
 }
 ```
-## Método Disponibles
+Método Disponibles
 
 | Nombre                  | Android | iOS | Web |
 | :-------------------- | :------ | :-- | :-- |
@@ -38,7 +38,7 @@ public class MainActivity extends BridgeActivity {
 | hasPermission         | ✅      | ✅  | ❌  |
 | requestPermission     | ✅      | ✅  | ❌  |
 
-## Usabilidad
+ Usabilidad
 
 ```typescript
 
