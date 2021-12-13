@@ -3,7 +3,8 @@ Gustos a parte, también he comentar que no todo es perfecto ya que aunque la in
 
 ## Speech-Recognition 
 
-## Instalación
+Primero que nada dejare un enlace a la documentación:
+
 
 To use npm
 
