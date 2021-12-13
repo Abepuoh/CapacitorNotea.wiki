@@ -3,16 +3,13 @@ Gustos a parte, también he comentar que no todo es perfecto ya que aunque la in
 
 ## Speech-Recognition 
 
-Primero que nada dejare un enlace a la documentación:
-
+Os dejaré un enlace a la documentación que realicé.
+![]( https://drive.google.com/file/d/1YqrtqRcTcG86EZRMdPrNGSApcjuZQ0D1/view?usp=sharing)
 
 To use npm
 
 ```bash
 npm install @capacitor-community/speech-recognition
-```
-
-```bash
 npx cap sync
 ```
 Para Android : Registra la aplicación en el mainActivity();
@@ -41,7 +38,8 @@ public class MainActivity extends BridgeActivity {
 | getSupportedLanguages | ✅      | ✅  | ❌  |
 | hasPermission         | ✅      | ✅  | ❌  |
 | requestPermission     | ✅      | ✅  | ❌  |
-## Usage
+
+## Usabilidad
 
 ```typescript
 
@@ -92,3 +90,5 @@ SpeechRecognition.hasPermission();
  */
 SpeechRecognition.requestPermission();
 ```
+
+##Text-To-Speech 
