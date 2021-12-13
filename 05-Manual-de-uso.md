@@ -9,13 +9,7 @@ de todo, y sobre la que el Css cumple su papel.
 2) Inicia sesión en la aplicación con la cuenta de Google.
 3) Nos vamos a la ventana de crear cuenta en la app, la cual nos envía también un email de verificación.
 4) Nos vamos a la cuenta de recuperar contraseña que Firebase gestiona de manera autónoma.
-
-![](https://media.discordapp.net/attachments/770749347750739999/919920382264344666/Registro.png?width=275&height=594)
-
 5) Creamos cuenta con email y contraseña.
-
-![](https://media.discordapp.net/attachments/770749347750739999/919920382490857482/Recovery.png?width=273&height=593)
-
 6) Firebase nos envía un correo para recuperar nuestras contraseñas.
 
 
