@@ -28,9 +28,9 @@ de todo, y sobre la que el Css cumple su papel.
 
 ![](https://cdn.discordapp.com/attachments/770749347750739999/919926693085466654/LOGIN-removebg-preview.png)
 
-1A) Agregas notas cuando estén los campos rellenos.
-2A) Activas el plugin y comienza a escuchar lo que dices.
-3A) Cierra la escucha y setea en **Description** lo que has hablado.
-1B) Cambia el idioma.
-1B) Echa foto y la muestra
-1B) Te sales de la aplicación y te deslogueas.
+1) Agregas notas cuando estén los campos rellenos.
+2) Activas el plugin y comienza a escuchar lo que dices.
+3) Cierra la escucha y setea en **Description** lo que has hablado.
+1) Cambia el idioma.
+1) Echa foto y la muestra
+1) Te sales de la aplicación y te deslogueas.
