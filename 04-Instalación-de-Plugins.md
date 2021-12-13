@@ -115,8 +115,8 @@ De acuerdo con la [Documentación Android](https://developer.android.com/referen
 import { TextToSpeech } from '@capacitor-community/text-to-speech';
 const speak = async () => {
   await TextToSpeech.speak({
-    text: 'This is a sample text.',
-    lang: 'en_US',
+    text: 'Aqui iría el texto que va a leer.',
+    lang: 'es-ES',
     rate: 1.0,
     pitch: 1.0,
     volume: 1.0,
