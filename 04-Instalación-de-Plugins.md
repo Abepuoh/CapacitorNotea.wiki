@@ -5,7 +5,7 @@ Gustos a parte, también he comentar que no todo es perfecto ya que aunque la in
 
 Os dejaré un enlace a la [documentación ]( https://drive.google.com/file/d/1YqrtqRcTcG86EZRMdPrNGSApcjuZQ0D1/view?usp=sharing)que realicé.
 
-To use npm
+**Intalación vía vpm**
 
 ```bash
 npm install @capacitor-community/speech-recognition
@@ -27,7 +27,7 @@ public class MainActivity extends BridgeActivity {
   }
 }
 ```
-Método Disponibles
+**Método Disponibles**
 
 | Nombre                  | Android | iOS | Web |
 | :-------------------- | :------ | :-- | :-- |
@@ -38,7 +38,7 @@ Método Disponibles
 | hasPermission         | ✅      | ✅  | ❌  |
 | requestPermission     | ✅      | ✅  | ❌  |
 
- Usabilidad
+** Usabilidad**
 
 ```typescript
 
@@ -89,5 +89,50 @@ SpeechRecognition.hasPermission();
  */
 SpeechRecognition.requestPermission();
 ```
+## Text-To-Speech
 
-##Text-To-Speech 
+**Instalación**
+
+```bash
+npm install @capacitor-community/text-to-speech
+npx cap sync
+```
+De acuerdo con la [Documentación Android](https://developer.android.com/reference/android/speech/tts/TextToSpeech), las aplicaciones destinadas a **Android 11** deben declarar [TextToSpeech.Engine.INTENT_ACTION_TTS_SERVICE](https://developer.android.com/reference/android/speech/tts/TextToSpeech.Engine#INTENT_ACTION_TTS_SERVICE) in the queries elements of their manifest:
+
+```xml
+<queries>
+  <intent>
+    <action android:name="android.intent.action.TTS_SERVICE" />
+  </intent>
+</queries>
+```
+
+[Aqui](https://github.com/robingenz/capacitor-plugin-demo/commit/b7dc6c6d6652be9356d354df1faeb6a40e442797) podrás encontrar un ejemplo de commit.
+
+**Usablidad**
+
+```typescript
+import { TextToSpeech } from '@capacitor-community/text-to-speech';
+const speak = async () => {
+  await TextToSpeech.speak({
+    text: 'This is a sample text.',
+    lang: 'en_US',
+    rate: 1.0,
+    pitch: 1.0,
+    volume: 1.0,
+    category: 'ambient',
+  });
+};
+const stop = async () => {
+  await TextToSpeech.stop();
+};
+const getSupportedLanguages = async () => {
+  const languages = await TextToSpeech.getSupportedLanguages();
+};
+const getSupportedVoices = async () => {
+  const voices = await TextToSpeech.getSupportedVoices();
+};
+const isLanguageSupported = async (lang: string) => {
+  const isSupported = await TextToSpeech.isLanguageSupported({ lang });
+};
+```
