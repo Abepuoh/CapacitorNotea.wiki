@@ -3,7 +3,7 @@ en primer lugar tendríamos una pantalla que realmente haría la función de dos
 de todo, y sobre la que el Css cumple su papel.
 
 ### LOGUEO, REGISTRO, RECUPERAR CUENTA.
-![](https://media.discordapp.net/attachments/770749347750739999/919920382738329620/Logeo.png?width=281&height=593)
+![](https://cdn.discordapp.com/attachments/770749347750739999/919922796568662036/LOGIN-removebg-preview.png)
 
 1) Inicia sesión en la aplicación con correo electrónico y contraseña.
 2) Inicia sesión en la aplicación con la cuenta de Google.
