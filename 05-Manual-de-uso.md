@@ -12,4 +12,14 @@ de todo, y sobre la que el Css cumple su papel.
 5) Creamos cuenta con email y contraseña.
 6) Firebase nos envía un correo para recuperar nuestras contraseñas.
 
+### PRIMERA PANTALLA
 
+![](https://cdn.discordapp.com/attachments/770749347750739999/919925027095347210/LOGIN-removebg-preview.png)
+
+1) Busca la nota que desees en el buscador.
+2) Arrastra a izquierda o derecha para borra nota o abrir modal nuevo para editarlas
+3) Edita una nota existente
+4) Puedes Hablar para que comience la grabación de la voz
+5) Para de escuchar y muestra en **Description **lo que has dicho.
+6) Reproduce la nota que has selecionado.
+7) Sales del modal y vuelves a la tabla notas
