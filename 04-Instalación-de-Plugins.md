@@ -3,8 +3,7 @@ Gustos a parte, también he comentar que no todo es perfecto ya que aunque la in
 
 ## Speech-Recognition 
 
-Os dejaré un enlace a la documentación que realicé.
-![]( https://drive.google.com/file/d/1YqrtqRcTcG86EZRMdPrNGSApcjuZQ0D1/view?usp=sharing)
+Os dejaré un enlace a la ![documentación ]( https://drive.google.com/file/d/1YqrtqRcTcG86EZRMdPrNGSApcjuZQ0D1/view?usp=sharing)que realicé.
 
 To use npm
 
