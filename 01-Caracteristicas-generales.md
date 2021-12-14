@@ -13,6 +13,8 @@ De esta manera, espero que el siguiente post ayude a personas que quieran crear 
 |  `ionic cap add android`                  | Genera la plataforma android |
 |  `ionic cap open android`                  | Abre el proyecto de android con Android Studio  |
 |  `ionic cap run android`                  | Sincroniza el proyecto de ionic con la app Nativa |
+|  `firebase init`                  | Conectas el proyecto con firebase  |
+|  `firebase deploy`                  | Despliegas la aplicación en firebase |
 
 ## CREA UN PROYECTO EN IONIC
 
