@@ -25,4 +25,4 @@ Si no hay ningún error, se debe abrir una pestaña del navegador con la App as�
 
 ![](https://fx2.com.uy/es/wp-content/uploads/2021/10/4.jpg.webp)
 
-Luego lo matamos para continuar** Ctrl + C**
+Luego lo matamos para continuar **Ctrl + C**
