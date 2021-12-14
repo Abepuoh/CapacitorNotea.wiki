@@ -6,4 +6,5 @@ Estructura de la documentación:
 | _[Organización de los paquetes](./02-Organización-de-paquetes)_| Información relacionada con la distribución del código.|
 | _[Puntos a destacar](./03-Instalación-de-Plugins)_       | Información acerca de como instalar los plugins |
 | _[Manual de uso](./04-Manual-de-uso)_       | Breve manual de uso de la aplicación. |
-| _[Conclusiones](./05-Conclusiones)_       | Sensaciones y aprendizajes adquiridos. |
+| _[Release y deploy](./05-Release-y-deploy)_       | Desplegar la aplicación |
+| _[Conclusiones](./06-Conclusiones)_       | Sensaciones y aprendizajes adquiridos. |
