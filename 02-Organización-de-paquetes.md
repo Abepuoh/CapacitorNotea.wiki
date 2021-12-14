@@ -4,8 +4,10 @@ Partimos de la base de que Ionic al crear un proyecto que no está en blanco, el
 
 Los archivos de la carpeta APP los he distribuido de la siguiente manera : 
 
-- TABS,TAB1,TAB2,TAB3 ----> Sería la estructura generado por defecto aquí en donde se desarrolla gran parte del proyecto ya que es donde tenemos las notas 
+- _**TABS,TAB1,TAB2,TAB3**_ ----> Sería la estructura generado por defecto aquí en donde se desarrolla gran parte del proyecto ya que es donde tenemos las notas 
                             y las tablas, los ion-searchbar, y algunos plugins.
 
--SHARED ----> Sería la zona que yo he elegido para alojar los ficheros** note.interface.ts** es decir las interfaces de las clases que usaremos en el 
-              proyecto.
+- _**SHARED**_ ----> Sería la zona que yo he elegido para alojar los ficheros** note.interface.ts** es decir las interfaces de las clases que usaremos en 
+ el          proyecto.
+
+-_** SERVICES**_
