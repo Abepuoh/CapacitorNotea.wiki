@@ -19,5 +19,5 @@ De esta manera, espero que el siguiente post ayude a personas que quieran crear 
 Crea un proyecto Ionic, esta app va a consumir el plugin que crearemos. 
 
 ![](https://fx2.com.uy/es/wp-content/uploads/2021/10/b1ed4171-19cb-4cf4-a809-3b81997fbe9d.jpg.webp)
-
 ![](https://fx2.com.uy/es/wp-content/uploads/2021/10/b1ed4171-19cb-4cf4-a809-3b81997fbe9d-1.jpg.webp)
+
