@@ -7,15 +7,15 @@ Los archivos de la carpeta APP los he distribuido de la siguiente manera :
 - _**TABS,TAB1,TAB2,TAB3**_ ----> Sería la estructura generado por defecto aquí en donde se desarrolla gran parte del proyecto ya que es donde tenemos las notas 
                             y las tablas, los ion-searchbar, y algunos plugins.
 
-- _**SHARED **_ ----> Sería la zona que yo he elegido para alojar los ficheros **Note.interface.ts** es decir las interfaces de las clases que usaremos en 
+- _**SHARED**_ ----> Sería la zona que yo he elegido para alojar los ficheros **Note.interface.ts** es decir las interfaces de las clases que usaremos en 
  el          proyecto.
 
-- _**SERVICES **_----> Esta carpeta corresponde con todos los servicios que tengo en esta aplicación y donde podríamos ubicar Notas.Service, Auth.Service o Guard.Service indispensable para el funcionamiento o la protección de rutas. 
+- _**SERVICES**_----> Esta carpeta corresponde con todos los servicios que tengo en esta aplicación y donde podríamos ubicar Notas.Service, Auth.Service o Guard.Service indispensable para el funcionamiento o la protección de rutas. 
 
-- _**PAGES **_----> Esta carpeta fue creada después de comenzar el proyecto y decidí que todas las "páginas" que tuvieran relevancia deberían ir dentro, el problema era que al pasar TABS, TAB1, TAB2 y TAB3 no cogía bien las rutas y por eso decidí dejar esas fuera y el resto dentro de la carpeta PAGES.
+- _**PAGES**_----> Esta carpeta fue creada después de comenzar el proyecto y decidí que todas las "páginas" que tuvieran relevancia deberían ir dentro, el problema era que al pasar TABS, TAB1, TAB2 y TAB3 no cogía bien las rutas y por eso decidí dejar esas fuera y el resto dentro de la carpeta PAGES.
 Aquí dentro encontraríamos EditModal, Login, Register y Recovery.
 
-- _**EXPLORE **_----> Barra de exploración que solo lleva: 
+- _**EXPLORE**_----> Barra de exploración que solo lleva: 
 ``` html
 <div id="container">
   <strong>{{ name }}</strong>
