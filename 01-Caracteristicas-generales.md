@@ -16,7 +16,7 @@ De esta manera, espero que el siguiente post ayude a personas que quieran crear 
 |  `firebase init`                  | Conectas el proyecto con firebase  |
 |  `firebase deploy`                  | Despliegas la aplicación en firebase |
 
-## CREA UN PROYECTO EN IONIC
+## Crea un proyecto en Ionic
 
 Crea un proyecto Ionic, esta app va a consumir el plugin que crearemos. 
 
@@ -28,3 +28,9 @@ Si no hay ningún error, se debe abrir una pestaña del navegador con la App as�
 ![](https://fx2.com.uy/es/wp-content/uploads/2021/10/4.jpg.webp)
 
 Luego lo matamos para continuar **Ctrl + C**
+
+## Instalar Capacitor
+
+1) Instalar Ionic Native Core: `npm install @ionic-native/core`
+2) Instalar plugin File:`npm install @ionic-native/file` .Con este plugin podremos determinar la ruta donde guardar los archivos, así como realizar otras operaciones como crear directorios, eliminar archivos, etc.
+3) Actualizar plugins: `npx cap sync android` .Tras ejecutar este comando observarás cambios en archivos como
