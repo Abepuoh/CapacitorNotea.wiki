@@ -1,1 +1,3 @@
-Partimos de la base de que Ionic al crear un proyecto que no está en blanco, el mismo nos genera la estructura básica que incluiría en nuestro caso las carpetas de **Tab1**,**Tab2**,**Tab3**,**Tabs**. A partir de aquí como ahora veremos en la imagen a continuación
+Partimos de la base de que Ionic al crear un proyecto que no está en blanco, el mismo nos genera la estructura básica que incluiría en nuestro caso las carpetas de **Tab1**,**Tab2**,**Tab3**,**Tabs**. A partir de aquí como ahora veremos en la imagen a continuación veremos como he distribuido el resto de archivos intentando siempre realizarlo de la mejor manera posible.
+
+![](https://cdn.discordapp.com/attachments/770749347750739999/920187184705859614/Untitled_Diagram.drawio.png)
