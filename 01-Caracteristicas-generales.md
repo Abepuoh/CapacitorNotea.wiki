@@ -24,3 +24,5 @@ Crea un proyecto Ionic, esta app va a consumir el plugin que crearemos.
 Si no hay ningún error, se debe abrir una pestaña del navegador con la App así: 
 
 ![](https://fx2.com.uy/es/wp-content/uploads/2021/10/4.jpg.webp)
+
+Luego lo matamos para continuar** Ctrl + C**
