@@ -39,4 +39,3 @@
 
 11.  Si está listo para publicar su comunicado, haga clic en **Publicar comunicado**. Para trabajar en el comunicado más tarde, haga clic en **Guardar borrador**. <span class="procedural-image-wrapper">![Botones Publicar versión y Borrador de versión](https://docs.github.com/assets/cb-9748/images/help/releases/release_buttons.png)</span> A continuación, puede ver sus versiones publicadas o borradores en el feed de versiones de su repositorio. Para más información, vea "[Ver las publicaciones y etiquetas de su repositorio](https://docs.github.com/assets/cb-68165/images/help/releases/refreshed-releases-overview-with-contributors.png)".
 
-Traducción realizada con la versión gratuita del traductor www.DeepL.com/Translator
