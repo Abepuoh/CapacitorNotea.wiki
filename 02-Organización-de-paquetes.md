@@ -1,1 +1,1 @@
-a
+Partimos de la base de que Ionic al crear un proyecto que no está en blanco, el mismo nos genera la estructura básica que incluiría en nuestro caso las carpetas de **Tab1**,**Tab2**,**Tab3**,**Tabs**. A partir de aquí como ahora veremos en la imagen a continuación
