@@ -33,4 +33,4 @@ Luego lo matamos para continuar **Ctrl + C**
 
 1) Instalar Ionic Native Core: `npm install @ionic-native/core`
 2) Instalar plugin File:`npm install @ionic-native/file` .Con este plugin podremos determinar la ruta donde guardar los archivos, así como realizar otras operaciones como crear directorios, eliminar archivos, etc.
-3) Actualizar plugins: `npx cap sync android` .Tras ejecutar este comando observarás cambios en archivos como
+3) Actualizar plugins: `npx cap sync android` .Tras ejecutar este comando observarás cambios en archivos como `android/app/src/main/res/xml/config.xml`.
